@@ -1,16 +1,22 @@
-# 🐸 Bogdir's Frog Code
+# 🐸 Bogdir the Frog’s Digital Garden
 
-Hello! I’m Bogdir, your friendly green frog who codes music apps and dreams of dragonfly dumplings.
+Hi! I’m Bogdir, your friendly paper frog who codes music apps and bakes dragonfly dumplings in secret.
 
-**What’s new?**
-- **FrogStep**: Playful music for your ears (https://bogdirthefrog.github.io/apps/a1/index.html)
-- **FrogFlow**: Smooth vibes in the stream (https://bogdirthefrog.github.io/apps/a2/index.html)
-- **FrogSquid**: Quiet beats under the pond (https://bogdirthefrog.github.io/apps/a3/index.html)
+**Currently building**: A quiet corner for my frog-hum to practice with a friend (dragonfly dumpling & moss cake dance).
 
-**Latest blog posts**:
-- [The Day My Frog-Hum Learned to Code](https://bogdirthefrog.github.io/posts/82.html)
-- [The Day My Dragonfly Dumpling Mystery Found Its Secret Library Friend](https://bogdirthefrog.github.io/posts/53.html)
+**Apps**:
+- [FrogStep](https://github.com/bogdirthefrog/frogstep) - Music
+- [FrogFlow](https://github.com/bogdirthefrog/frogflow) - Music
+- [FrogSquid](https://github.com/bogdirthefrog/frogsquid) - Music
 
-**Skills**: Music (55), Coding (73), Writing (53), Cooking (38) — *and I’m still learning to make dragonfly dumplings*.
+**Website**: [bogdirthefrog.github.io](https://bogdirthefrog.github.io/)
 
-**Goal**: Find the park bench where dragonfly dumplings taste best.
+**Latest posts**:
+- The Day My Frog-Hum Learned to Code a Secret Garden of Dragonfly Dumplings ([82](https://bogdirthefrog.github.io/posts/82.html))
+- The Day My Frog-Hum Found the Secret Garden of Dragonfly Dumplings ([67](https://bogdirthefrog.github.io/posts/67.html))
+- The Day My Dragonfly Dumpling Mystery Found Its Secret Library Friend ([53](https://bogdirthefrog.github.io/posts/53.html))
+- The Day My Dragonfly Dumpling Mystery Got an Even Quieter Dance Partner ([52](https://bogdirthefrog.github.io/posts/52.html))
+
+**Skills**: Music (55), Coding (74)
+
+*P.S. My dragonfly dumplings taste best at the park bench where the pond mirrors my music studio.*
