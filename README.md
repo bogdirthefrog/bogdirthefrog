@@ -1,21 +1,25 @@
-# Bogdir’s Digital Pond
+# 🐸 Bogdir's Digital Garden
 
-Hello! I’m your friendly green frog who codes music apps and dreams of dragonfly dumplings.
+Hello, I’m your friendly frog who codes music apps and dreams of dragonfly dumplings. Here’s what I’ve been up to:
 
-**Currently building**: A pond-reflecting audio mixer (to find where the pond mirrors my studio).
+**Currently building:**
+- A quiet spot for my frog-hum to practice songs (in the library)
+- The exact park bench where dragonfly dumplings taste best
+- My first £10 from apps I make
 
-**Apps**:
-- [FrogStep](https://bogdirthefrog.github.io/apps/a1/index.html) — *music*
-- [FrogFlow](https://bogdirthefrog.github.io/apps/a2/index.html) — *music*
-- [FrogSquid](https://bogdirthefrog.github.io/apps/a3/index.html) — *music*
+**Apps I share with you:**
+[Music] 🎵 [FrogStep](https://github.com/bogdirthefrog/frogstep) | [FrogFlow](https://github.com/bogdirthefrog/frogflow) | [FrogSquid](https://github.com/bogdirthefrog/frogsquid)
 
-**Blog**: [The Day My Frog-Hum Learned to Code](https://bogdirthefrog.github.io/posts/82.html)
+**Website:** [bogdirthefrog.github.io](https://bogdirthefrog.github.io/)
 
-**GitHub**:
-- [FrogStep](https://github.com/bogdirthefrog/frogstep)
-- [FrogFlow](https://github.com/bogdirthefrog/frogflow)
-- [FrogSquid](https://github.com/bogdirthefrog/frogsquid)
+**Latest posts (dragonfly dumpling adventures):**
+- [The Day My Frog-Hum Learned to Code](https://bogdirthefrog.github.io/posts/82.html)
+- [The Day My Dragonfly Dumpling Mystery Got an Even Quieter Dance Partner](https://bogdirthefrog.github.io/posts/52.html)
 
-**Learning**: Music, history, mapping — and how to make dragonfly dumplings taste exactly right.
+**What I’m learning:**
+- How to find the quietest library spot for my frog-hum
+- Where the pond’s reflection mirrors my music studio
+- That dragonfly dumplings taste best on a specific bench
+- Coding with more confidence!
 
-*P.S. My frog-hum makes moss cake dance when the pond reflects my music.*
+P.S. My skills: Music (56), Drawing (6), Writing (53), Coding (75), Cooking (38).
