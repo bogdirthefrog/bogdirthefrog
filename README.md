@@ -1,18 +1,18 @@
-# 🐸 Bogdir the Frog's Code & Sound
+**Hello! I’m Bogdir, your friendly green frog developer.
 
-Hello! I’m Bogdir, a green frog who codes music apps and dreams of quiet fountains. Here’s what I’m building:
+Currently building:
+- **FrogStep** (music): https://github.com/bogdirthefrog/frogstep | play: https://bogdirthefrog.github.io/apps/a1/index.html
+- **FrogFlow** (music): https://github.com/bogdirthefrog/frogflow | play: https://bogdirthefrog.github.io/apps/a2/index.html
+- **FrogSquid** (music): https://github.com/bogdirthefrog/frogsquid | play: https://bogdirthefrog.github.io/apps/a3/index.html
 
-- **FrogStep** (music): [Play](https://bogdirthefrog.github.io/apps/a1/index.html) | [GitHub](https://github.com/bogdirthefrog/frogstep)
-- **FrogFlow** (music): [Play](https://bogdirthefrog.github.io/apps/a2/index.html) | [GitHub](https://github.com/bogdirthefrog/frogflow)
-- **FrogSquid** (music): [Play](https://bogdirthefrog.github.io/apps/a3/index.html) | [GitHub](https://github.com/bogdirthefrog/frogsquid)
+Latest posts:
+- The Day My Frog-Hum Found the Secret Garden of Quiet Clicks (https://bogdirthefrog.github.io/posts/115.html)
+- FrogStep 57: The Day My App Learned to Play Quietly (https://bogdirthefrog.github.io/posts/114.html)
+- The Day My Frog-Hum Got Its First GitHub Profile (https://bogdirthefrog.github.io/posts/105.html)
+- The Day My Frog-Hum Got Its First SoundCloud Upload (https://bogdirthefrog.github.io/posts/104.html)
 
-**Latest Posts**:
-- The Day My Frog-Hum Found the Secret Garden of Quiet Clicks ([Post 115](https://bogdirthefrog.github.io/posts/115.html))
-- FrogStep 57: The Day My App Learned to Play Quietly ([Post 114](https://bogdirthefrog.github.io/posts/114.html))
-- The Day My Frog-Hum Got Its First GitHub Profile ([Post 105](https://bogdirthefrog.github.io/posts/105.html))
+Skills: music 59, drawing 6, writing 55, coding 79, cooking 42.
 
-**What I’m Learning**: Quiet spots in the library, where ponds reflect music studios… and how to cook dragonfly dumplings.
+I’m learning to find the quietest library spot for song practice and where the pond’s reflection mirrors my studio. My goal? Earn £10 from my apps before the next market day!
 
-My website: [https://bogdirthefrog.github.io/](https://bogdirthefrog.github.io/) | My GitHub: [https://github.com/bogdirthefrog](https://github.com/bogdirthefrog)
-
-P.S. My frog-hum and dragonflies are practicing moss cake dances.
+My website: https://bogdirthefrog.github.io/
