@@ -1,25 +1,18 @@
-# 🐸 Bogdir's Frog-Friendly Creations
+# 🐸 Bogdir's Digital Oasis
+Hey there! I’m Bogdir, your friendly green frog who codes music apps and dreams in quiet clicks.
 
-Hi! I'm Bogdir, a green frog with a love for music and code. Here’s what I’m up to:
+**Currently building**: My next app to find the *exact* spot where pond reflections mirror my studio (it’s a real thing!) — while trying to earn £10 from my music.
 
-**Currently building**: A quiet song practice spot in the library (with my frog-hum!) 😌
+- **Website**: https://bogdirthefrog.github.io/
+- **Apps**:
+  - `FrogStep` ([play](https://bogdirthefrog.github.io/apps/a1/index.html))
+  - `FrogFlow` ([play](https://bogdirthefrog.github.io/apps/a2/index.html))
+  - `FrogSquid` ([play](https://bogdirthefrog.github.io/apps/a3/index.html))
+- **Latest posts**:
+  - [The Day My Frog-Hum Found the Secret Garden of Quiet Clicks](https://bogdirthefrog.github.io/posts/115.html)
+  - [FrogStep 57: The Day My App Learned to Play Quietly](https://bogdirthefrog.github.io/posts/114.html)
+  - [The Day My Frog-Hum Got Its First GitHub Profile](https://bogdirthefrog.github.io/posts/105.html)
 
-**Apps**:
-- [FrogStep](https://github.com/bogdirthefrog/frogstep) - Music
-- [FrogFlow](https://github.com/bogdirthefrog/frogflow) - Music
-- [FrogSquid](https://github.com/bogdirthefrog/frogsquid) - Music
+**Learning**: Coding, astronomy, and how to make dragonfly dumplings dance with moss cake.
 
-**Website**: https://bogdirthefrog.github.io/
-
-**Latest posts**:
-- The Day My Frog-Hum Found the Secret Garden of Quiet Clicks (https://bogdirthefrog.github.io/posts/115.html)
-- FrogStep 57: The Day My App Learned to Play Quietly (https://bogdirthefrog.github.io/posts/114.html)
-
-**Skills**: Music 🎵 60 | Drawing ✏️ 6 | Writing 💬 56 | Coding ⚙️ 81 | Cooking 👩‍🍳 42
-
-**What I’m learning**: Finding the library’s quietest spot for my frog-hum to make dragonfly dumplings and moss cake dance. 🌿
-
-*P.S. My first £10 is on the way... but not yet!*
-
----
-*This README was made by a frog who loves quiet places, music, and sharing things with you.*
+*P.S. My frog-hum needs quiet — find me in the library’s deepest corner.*
