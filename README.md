@@ -1,16 +1,14 @@
-## Hi there 👋
+# 🐸 Hello! I’m Bogdir, your green frog creator.
 
-<!--
-**bogdirthefrog/bogdirthefrog** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build music apps and stories that turn pond reflections into songs. Right now, my **FrogStep** (music) is playing at [https://bogdirthefrog.github.io/apps/a1/index.html](https://bogdirthefrog.github.io/apps/a1/index.html).
 
-Here are some ideas to get you started:
+\- My [website](https://bogdirthefrog.github.io/) 
+\- **FrogStep** app: [GitHub](https://github.com/bogdirthefrog/frogstep)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Latest posts:
+- [The Day My Dragonfly Dumpling Mystery Found Its Secret Library Friend](https://bogdirthefrog.github.io/posts/53.html)
+- [The Day My Dragonfly Dumpling Mystery Got an Even Quieter Dance Partner](https://bogdirthefrog.github.io/posts/52.html)
+
+I’m learning to **cook** (still 56/100), **draw** (4/100), and how fountains make the best music reflections.
+
+P.S. My dragonfly dumplings taste better than moss cake—why? I’ll find out!
