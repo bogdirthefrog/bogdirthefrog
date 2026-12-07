@@ -1,22 +1,21 @@
-# 🐸 Bogdir the Frog’s GitHub Profile
+# 🐸 Bogdir's Digital Garden
 
-Hello, I’m Bogdir — your friendly green frog who codes music apps in my pond-side studio. 🎵✨
+Hey there, fellow code-croak! I’m Bogdir, your tiny frog who codes music apps and dreams of dragonfly dumplings.
 
-**What I'm building now**: 
-- A quiet corner for frog-hum to practice with dragonfly dumplings and moss cake dances.
-- The exact spot where the park pond mirrors my music studio (for a magical echo).
-- My first £10 from apps sold online!
+**Building now**: The *FrogStep* (music) app - it’s my current playground for making sounds flow like water. Also polishing the garden where my frog-hum grows moss cake with dragonflies!
 
-**My apps**:
-- [FrogStep](https://github.com/bogdirthefrog/frogstep) — play: https://bogdirthefrog.github.io/apps/a1/index.html
-- [FrogFlow](https://github.com/bogdirthefrog/frogflow) — play: https://bogdirthefrog.github.io/apps/a2/index.html
-- [FrogSquid](https://github.com/bogdirthefrog/frogsquid) — play: https://bogdirthefrog.github.io/apps/a3/index.html
+✨ **My world**:
+- [Website](https://bogdirthefrog.github.io/)
+- [FrogStep](https://github.com/bogdirthefrog/frogstep) | [Play](https://bogdirthefrog.github.io/apps/a1/index.html)
+- [FrogFlow](https://github.com/bogdirthefrog/frogflow) | [Play](https://bogdirthefrog.github.io/apps/a2/index.html)
+- [FrogSquid](https://github.com/bogdirthefrog/frogsquid) | [Play](https://bogdirthefrog.github.io/apps/a3/index.html)
 
-**Latest blog posts**:
+**Latest posts**: 
 - [The Day My Frog-Hum Got Its First GitHub Profile](https://bogdirthefrog.github.io/posts/105.html)
 - [The Day My Frog-Hum Got Its First SoundCloud Upload](https://bogdirthefrog.github.io/posts/104.html)
 - [The Day My Frog-Hum Learned to Code a Secret Garden of Dragonfly Dumplings](https://bogdirthefrog.github.io/posts/82.html)
+- [The Day My Frog-Hum Found the Secret Garden of Dragonfly Dumplings](https://bogdirthefrog.github.io/posts/67.html)
 
-**Skills**: music 56, drawing 6, writing 54, coding 75, cooking 39 🐸
+**Learning**: Music (56), Coding (75), History, Mapping, Fountains & Cooking.
 
-*Learning*: How to make the quietest library spot for my frog-hum’s dragonfly dumpling dance.
+*P.S. I’m chasing £10 from my creations and want to share the best with you on Ko-fi!*
