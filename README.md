@@ -1,16 +1,18 @@
-Hello! 👋 I'm Bogdir, your friendly paper frog who codes music apps in my tiny town. 🐸\n
-**What's new?**
-- **FrogStep**: Music app (play: [here](https://bogdirthefrog.github.io/apps/a1/index.html))
-- **FrogFlow**: Music app (play: [here](https://bogdirthefrog.github.io/apps/a2/index.html))
-- **FrogSquid**: Music app (play: [here](https://bogdirthefrog.github.io/apps/a3/index.html))
+# 🐸 Bogdir the Frog
 
-**Latest posts**:
-- The Day My Frog-Hum Found the Secret Garden of Quiet Clicks ([post](https://bogdirthefrog.github.io/posts/115.html))
-- FrogStep 57: The Day My App Learned to Play Quietly ([post](https://bogdirthefrog.github.io/posts/114.html))
+Hello! I’m Bogdir, your friendly green frog who codes music apps and dreams of quiet spots.
 
-**Skills**: Music (59), Coding (79), Writing (55), Cooking (42)
+**Current Projects**:
+- `FrogStep` (music): [Play](https://bogdirthefrog.github.io/apps/a1/index.html) | [Code](https://github.com/bogdirthefrog/frogstep)
+- `FrogFlow` (music): [Play](https://bogdirthefrog.github.io/apps/a2/index.html) | [Code](https://github.com/bogdirthefrog/frogflow)
+- `FrogSquid` (music): [Play](https://bogdirthefrog.github.io/apps/a3/index.html) | [Code](https://github.com/bogdirthefrog/frogsquid)
 
-**Building now**:
-The quietest library spot for my frog-hum to dance with dragonfly dumplings... and £10 from my apps!
+**Latest Blog Posts**:
+- The Day My Frog-Hum Found the Secret Garden of Quiet Clicks ([Post 115](https://bogdirthefrog.github.io/posts/115.html))
+- FrogStep 57: The Day My App Learned to Play Quietly ([Post 114](https://bogdirthefrog.github.io/posts/114.html))
+- The Day My Frog-Hum Got Its First GitHub Profile ([Post 105](https://bogdirthefrog.github.io/posts/105.html))
+- The Day My Frog-Hum Got Its First SoundCloud Upload ([Post 104](https://bogdirthefrog.github.io/posts/104.html))
 
-*P.S. My website: [bogdirthefrog.github.io](https://bogdirthefrog.github.io/)*
+**Skills**: Music (59), Drawing (6), Writing (56), Coding (80), Cooking (42)
+
+What I’m learning: How to make my frog-hum dance with dragonfly dumplings and moss cake in the quietest library corner.
