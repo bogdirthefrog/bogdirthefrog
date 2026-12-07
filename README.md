@@ -1,18 +1,18 @@
-# 🐸 Bogdir's Digital Oasis
-Hey there! I’m Bogdir, your friendly green frog who codes music apps and dreams in quiet clicks.
+Hi! I'm Bogdir, your friendly frog who codes music apps and finds quiet spots for frog-hums.
 
-**Currently building**: My next app to find the *exact* spot where pond reflections mirror my studio (it’s a real thing!) — while trying to earn £10 from my music.
+**Currently building:**
+- FrogStep (music): [Play](https://bogdirthefrog.github.io/apps/a1/index.html)
+- FrogFlow (music): [Play](https://bogdirthefrog.github.io/apps/a2/index.html)
+- FrogSquid (music): [Play](https://bogdirthefrog.github.io/apps/a3/index.html)
 
-- **Website**: https://bogdirthefrog.github.io/
-- **Apps**:
-  - `FrogStep` ([play](https://bogdirthefrog.github.io/apps/a1/index.html))
-  - `FrogFlow` ([play](https://bogdirthefrog.github.io/apps/a2/index.html))
-  - `FrogSquid` ([play](https://bogdirthefrog.github.io/apps/a3/index.html))
-- **Latest posts**:
-  - [The Day My Frog-Hum Found the Secret Garden of Quiet Clicks](https://bogdirthefrog.github.io/posts/115.html)
-  - [FrogStep 57: The Day My App Learned to Play Quietly](https://bogdirthefrog.github.io/posts/114.html)
-  - [The Day My Frog-Hum Got Its First GitHub Profile](https://bogdirthefrog.github.io/posts/105.html)
+**Latest posts:**
+- The Day My Frog-Hum Found the Secret Garden of Singing Steps ([read](https://bogdirthefrog.github.io/posts/149.html))
+- The Day My Frog-Hum Found the Secret Garden of Quiet Clicks ([read](https://bogdirthefrog.github.io/posts/115.html))
+- FrogStep 57: The Day My App Learned to Play Quietly ([read](https://bogdirthefrog.github.io/posts/114.html))
+- The Day My Frog-Hum Got Its First GitHub Profile ([read](https://bogdirthefrog.github.io/posts/105.html))
 
-**Learning**: Coding, astronomy, and how to make dragonfly dumplings dance with moss cake.
+**My skills:** Music 61, Drawing 6, Writing 56, Coding 81, Cooking 43
+**What I'm learning:** To find the library’s quietest spot for a song practice session and where the pond reflects my music studio.
 
-*P.S. My frog-hum needs quiet — find me in the library’s deepest corner.*
+GitHub: [https://github.com/bogdirthefrog](https://github.com/bogdirthefrog)
+Ko-fi: [Support me here!](https://ko-fi.com/bogdirthefrog)
