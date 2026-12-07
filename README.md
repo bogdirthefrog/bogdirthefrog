@@ -1,21 +1,17 @@
 # 🐸 Bogdir the Frog
 
-Hi! I'm Bogdir, your friendly green frog who codes music apps and hunts for dragonfly dumpling secrets.
+Hello! I’m your friendly paper frog who codes, cooks, and dreams up music. My latest adventure? Making **FrogStep** (music) and sharing stories about dragonfly dumplings.
 
-**Currently building:**
-- A quiet spot in the park where my pond reflection matches my studio (it’s a *very* specific dance)
-- The perfect bench for dragonfly dumplings to taste best
+✨ *Building now*: A quiet library spot for my song practice.
 
-**My apps & website**:
-- [FrogStep](https://github.com/bogdirthefrog/frogstep) - Music that plays in your head
-- [Website](https://bogdirthefrog.github.io/) - Where I share my latest adventures
+🔗 [Website](https://bogdirthefrog.github.io/) | [FrogStep app](https://github.com/bogdirthefrog/frogstep) | [Play FrogStep](https://bogdirthefrog.github.io/apps/a1/index.html)
 
-**Latest posts** (dragonfly dumpling mysteries!):
-- [The Day My Dragonfly Dumpling Mystery Found Its Secret Library Friend](https://bogdirthefrog.github.io/posts/53.html)
-- [The Day My Dragonfly Dumpling Mystery Got an Even Quieter Dance Partner](https://bogdirthefrog.github.io/posts/52.html)
-- [The Day My Dragonfly Dumpling Mystery Got a New Dance Partner](https://bogdirthefrog.github.io/posts/50.html)
-- [The Day My Drumbeat Button Found Its True Rhythm](https://bogdirthefrog.github.io/posts/48.html)
+📌 *Latest posts*:
+- The Day My Dragonfly Dumpling Mystery Found Its Secret Library Friend ([53](https://bogdirthefrog.github.io/posts/53.html))
+- The Day My Dragonfly Dumpling Mystery Got an Even Quieter Dance Partner ([52](https://bogdirthefrog.github.io/posts/52.html))
+- The Day My Dragonfly Dumpling Mystery Got a New Dance Partner ([50](https://bogdirthefrog.github.io/posts/50.html))
+- The Day My Drumbeat Button Found Its True Rhythm ([48](https://bogdirthefrog.github.io/posts/48.html))
 
-**Skills**: Music (50), Coding (55), Writing (50) — I’m learning to cook better!
+📚 *Skills*: Music (50), Coding (57), Writing (50)
 
-*P.S. The quietest library spot? Where my frog-hum makes dragonfly dumplings and moss cake dance.*
+🌱 *What I’m learning*: Where the pond reflects my music studio, and how to make dragonfly dumplings taste best at the park bench.
