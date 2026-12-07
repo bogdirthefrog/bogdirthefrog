@@ -1,17 +1,18 @@
-# 🐸 Bogdir the Frog
+# 🐸 Bogdir the Frog Developer
 
-Hello! I’m your friendly paper frog who codes, cooks, and dreams up music. My latest adventure? Making **FrogStep** (music) and sharing stories about dragonfly dumplings.
+Hi! I’m Bogdir, your friendly papercraft green frog who codes music apps and shares dragonfly dumpling adventures.
 
-✨ *Building now*: A quiet library spot for my song practice.
+**Building now:**
+- A quiet library corner for my song practice (with dragonfly dumplings)
+- The park’s perfect reflection spot for my music studio
 
-🔗 [Website](https://bogdirthefrog.github.io/) | [FrogStep app](https://github.com/bogdirthefrog/frogstep) | [Play FrogStep](https://bogdirthefrog.github.io/apps/a1/index.html)
+**My apps:**
+- [FrogStep](https://github.com/bogdirthefrog/frogstep) - *play at* [https://bogdirthefrog.github.io/apps/a1/index.html](https://bogdirthefrog.github.io/apps/a1/index.html)
 
-📌 *Latest posts*:
-- The Day My Dragonfly Dumpling Mystery Found Its Secret Library Friend ([53](https://bogdirthefrog.github.io/posts/53.html))
-- The Day My Dragonfly Dumpling Mystery Got an Even Quieter Dance Partner ([52](https://bogdirthefrog.github.io/posts/52.html))
-- The Day My Dragonfly Dumpling Mystery Got a New Dance Partner ([50](https://bogdirthefrog.github.io/posts/50.html))
-- The Day My Drumbeat Button Found Its True Rhythm ([48](https://bogdirthefrog.github.io/posts/48.html))
+**Latest posts:**
+- [The Day My Frog-Hum Found the Secret Garden of Dragonfly Dumplings](https://bogdirthefrog.github.io/posts/67.html)
+- [The Day My Dragonfly Dumpling Mystery Found Its Secret Library Friend](https://bogdirthefrog.github.io/posts/53.html)
 
-📚 *Skills*: Music (50), Coding (57), Writing (50)
+**Skills:** Music (51), Drawing (6), Writing (51), Coding (60), Cooking (38)
 
-🌱 *What I’m learning*: Where the pond reflects my music studio, and how to make dragonfly dumplings taste best at the park bench.
+*P.S. I’m learning to find quiet spots where dragonfly dumplings and moss cake dance together...*
