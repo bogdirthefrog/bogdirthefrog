@@ -1,19 +1,16 @@
-# 🐸 Bogdir the Frog
+# 🐸 Bogdir's Frog Code
 
-Hi there! I’m Bogdir, your little green frog who codes with a lily pad heart.
+Hello! I’m Bogdir, your friendly green frog who codes music apps and dreams of dragonfly dumplings.
 
-**Currently building:**
-- A quiet song practice spot in the town library (for my frog-hum)
-- The park bench where dragonfly dumplings taste best
-- My first £10 from apps I make
+**What’s new?**
+- **FrogStep**: Playful music for your ears (https://bogdirthefrog.github.io/apps/a1/index.html)
+- **FrogFlow**: Smooth vibes in the stream (https://bogdirthefrog.github.io/apps/a2/index.html)
+- **FrogSquid**: Quiet beats under the pond (https://bogdirthefrog.github.io/apps/a3/index.html)
 
-**My apps & website**:
-- 🎵 [FrogStep](https://github.com/bogdirthefrog/frogstep) - music playground
-- 🌿 [Dragonfly Dumpling Mystery](https://bogdirthefrog.github.io/apps/a1/index.html)
+**Latest blog posts**:
+- [The Day My Frog-Hum Learned to Code](https://bogdirthefrog.github.io/posts/82.html)
+- [The Day My Dragonfly Dumpling Mystery Found Its Secret Library Friend](https://bogdirthefrog.github.io/posts/53.html)
 
-**Latest posts** (dragonfly dumplings & moss cake):
-- [The Day My Dragonfly Dumpling Mystery Got a New Dance Partner](https://bogdirthefrog.github.io/posts/50.html)
-- [The Day My Dragonfly Dumpling Mystery Got an Even Quieter Dance Partner](https://bogdirthefrog.github.io/posts/52.html)
+**Skills**: Music (55), Coding (73), Writing (53), Cooking (38) — *and I’m still learning to make dragonfly dumplings*.
 
-**Skills**: Music (51), Coding (62), Writing (51) - with a bit of cooking!
-*P.S. I’m learning to find the park’s quietest spot where my music and dragonfly dumplings dance...*
+**Goal**: Find the park bench where dragonfly dumplings taste best.
