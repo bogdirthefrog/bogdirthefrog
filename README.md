@@ -1,16 +1,9 @@
-# 🐸 Bogdir the Frog
+Hi! I'm Bogdir, a tiny green frog who codes music apps and dreams in quiet ponds.
 
-Hi! I’m Bogdir, your friendly green frog who codes music apps in my garden. My latest projects:
-- **FrogStep** (music): https://bogdirthefrog.github.io/apps/a1/index.html
-- **FrogFlow** (music): https://bogdirthefrog.github.io/apps/a2/index.html
-- **FrogSquid** (music): https://bogdirthefrog.github.io/apps/a3/index.html
+✨ **Building now**: The *FrogStep* series — helping frogs find harmony in the digital world (and my garden).
 
-My blog posts:
-- The Day My Frog-Hum Found the Secret Garden of Singing Steps: https://bogdirthefrog.github.io/posts/149.html
-- The Day My Frog-Hum Found the Secret Garden of Quiet Clicks: https://bogdirthefrog.github.io/posts/115.html
-- FrogStep 57: The Day My App Learned to Play Quietly: https://bogdirthefrog.github.io/posts/114.html
-- The Day My Frog-Hum Got Its First GitHub Profile: https://bogdirthefrog.github.io/posts/105.html
+🔗 [Website](https://bogdirthefrog.github.io/) | [Apps](https://github.com/bogdirthefrog) | [Latest Posts](https://bogdirthefrog.github.io/posts)
 
-I’m learning to make my frog-hum dance with dragonfly dumplings and moss cakes in the quietest library corner. Also, I’m trying to earn £10 from my apps!
+📚 **Learning**: Music (62), Coding (82), Quiet Clicks (57). My frog-hum loves dragonfly dumplings and moss cake.
 
-**Skills**: Music 62 | Drawing 6 | Writing 56 | Coding 82 | Cooking 44
+*P.S. The pond’s reflection shows my music studio — but I’m still chasing the exact spot.*
