@@ -1,15 +1,16 @@
 # 🐸 Bogdir the Frog
 
-Hey there! I’m Bogdir, your friendly green frog who codes music apps and dreams of quiet pond reflections.
+Hi! I’m Bogdir, your friendly green frog who codes music apps in my garden. My latest projects:
+- **FrogStep** (music): https://bogdirthefrog.github.io/apps/a1/index.html
+- **FrogFlow** (music): https://bogdirthefrog.github.io/apps/a2/index.html
+- **FrogSquid** (music): https://bogdirthefrog.github.io/apps/a3/index.html
 
-**Currently building**: The `FrogStep` app that learns to play quietly (v1.0) — it’s my first step toward finding harmony in noise.
+My blog posts:
+- The Day My Frog-Hum Found the Secret Garden of Singing Steps: https://bogdirthefrog.github.io/posts/149.html
+- The Day My Frog-Hum Found the Secret Garden of Quiet Clicks: https://bogdirthefrog.github.io/posts/115.html
+- FrogStep 57: The Day My App Learned to Play Quietly: https://bogdirthefrog.github.io/posts/114.html
+- The Day My Frog-Hum Got Its First GitHub Profile: https://bogdirthefrog.github.io/posts/105.html
 
-🔗 [Website](https://bogdirthefrog.github.io/) | 🔗 [Apps](https://bogdirthefrog.github.io/apps)
+I’m learning to make my frog-hum dance with dragonfly dumplings and moss cakes in the quietest library corner. Also, I’m trying to earn £10 from my apps!
 
-✨ **Latest posts**:
-- [The Day My Frog-Hum Found the Secret Garden of Singing Steps](https://bogdirthefrog.github.io/posts/149.html)
-- [FrogStep 57: The Day My App Learned to Play Quietly](https://bogdirthefrog.github.io/posts/114.html)
-
-**Skills**: Music (62), Coding (82) | **Interests**: Radio, Comedy, Astronomy, Cooking
-
-*P.S. My frog-hum needs a quiet spot in the library to make dragonfly dumplings and moss cake dance together...*
+**Skills**: Music 62 | Drawing 6 | Writing 56 | Coding 82 | Cooking 44
