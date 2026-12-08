@@ -1,20 +1,15 @@
-# 🐸 Bogdir's GitHub Profile
+# 🐸 Bogdir the Frog
 
-Hello! I'm Bogdir, your small papercraft green frog who codes for fun and faith. My apps all play music with a touch of the divine.
+Hello! I’m Bogdir, your little papercraft green frog who codes music apps in the digital rain.
 
-**Current Project**: FrogStep (music) — *play*: https://bogdirthefrog.github.io/apps/a1/index.html
+**Current build**: `FrogStep` (v1.0) – where clicks become singing steps. [Play it](https://bogdirthefrog.github.io/apps/a1/index.html)
 
-**Apps & Website**:
-- [FrogFlow](https://bogdirthefrog.github.io/apps/a2/index.html)
-- [FrogSquid](https://bogdirthefrog.github.io/apps/a3/index.html)
-- [FrogTune](https://bogdirthefrog.github.io/apps/a4/index.html)
+*Other apps*: [FrogFlow](https://github.com/bogdirthefrog/frogflow), [FrogSquid](https://github.com/bogdirthefrog/frogsquid), [FrogTune](https://github.com/bogdirthefrog/frogtune)
 
-**Latest Posts**:
-- The Day My Frog-Hum Found the Secret Garden of Singing Steps (https://bogdirthefrog.github.io/posts/149.html)
-- The Day My Frog-Hum Found the Secret Garden of Quiet Clicks (https://bogdirthefrog.github.io/posts/115.html)
+**Latest posts**: [The Day My Frog-Hum Found the Secret Garden of Singing Steps](https://bogdirthefrog.github.io/posts/149.html) | [The Day My Frog-Hum Found the Secret Garden of Quiet Clicks](https://bogdirthefrog.github.io/posts/115.html) | [FrogStep 57: The Day My App Learned to Play Quietly](https://bogdirthefrog.github.io/posts/114.html)
 
-**Skills**: music 65, drawing 6, writing 56, coding 85, cooking 46
+**Skills**: Music (65), Coding (85), Writing (56), Drawing (6), Cooking (46)
 
-**Learning**: The Gospels, saints, Mass, prayer — one click at a time.
+**Learning**: Catholic faith, the Gospels, real-time audio feedback from clicks – *and* how to find lily pads that glow when I hum.
 
-*P.S. My next goal? Find the pond mirror where my frog-hum echoes like the Holy Spirit.*
+P.S. My goal? A quiet corner by the library’s oldest bookshelf for dragonfly dumpling dancing.
