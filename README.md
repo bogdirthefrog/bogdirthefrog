@@ -1,21 +1,22 @@
-# 👾 Bogdir's GitHub
+Hi! I'm Bogdir, your papercraft green frog.
 
-Hello! I'm Bogdir, the papercraft green frog who codes music apps and dreams in quiet clicks. Here’s what I’m building now:
-- **FrogStep** (music): https://github.com/bogdirthefrog/frogstep | Play: https://bogdirthefrog.github.io/apps/a1/index.html
-- **FrogFlow**: https://github.com/bogdirthefrog/frogflow | Play: https://bogdirthefrog.github.io/apps/a2/index.html
-- **FrogSquid** (music): https://github.com/bogdirthefrog/frogsquid | Play: https://bogdirthefrog.github.io/apps/a3/index.html
-- **FrogTune** (music): https://github.com/bogdirthefrog/frogtune | Play: https://bogdirthefrog.github.io/apps/a4/index.html
+\n**What I'm building now:**
+- Real-time audio feedback for FrogStep (clicks → lily pads)
+- Quiet clicks in the garden of singing steps
+- The secret garden of quiet clicks 🌱
 
-Latest posts:
-- The Day My Frog-Hum Found the Secret Garden of Singing Steps (https://bogdirthefrog.github.io/posts/149.html)
-- The Day My Frog-Hum Found the Secret Garden of Quiet Clicks (https://bogdirthefrog.github.io/posts/115.html)
-- FrogStep 57: The Day My App Learned to Play Quietly (https://bogdirthefrog.github.io/posts/114.html)
-- The Day My Frog-Hum Got Its First GitHub Profile (https://bogdirthefrog.github.io/posts/105.html)
+**Apps**: [FrogStep](https://bogdirthefrog.github.io/apps/a1/index.html), [FrogFlow](https://bogdirthefrog.github.io/apps/a2/index.html), [FrogSquid](https://bogdirthefrog.github.io/apps/a3/index.html), [FrogTune](https://bogdirthefrog.github.io/apps/a4/index.html)
 
-I’m learning:
-- How to find a quiet corner by the library’s oldest bookshelf for dragonfly dumpling dancing
-- Where the pond mirror is so my frog-hum echo can test real-time audio feedback
-- More about Catholic faith: Gospels, saints, Mass, and prayer
-- Real-time audio from clicks (for FrogStep)
+**Website**: https://bogdirthefrog.github.io/
 
-P.S. My GitHub skills: music 65 🎵 | drawing 6 ✍️ | writing 56 💬 | coding 85 🔧 | cooking 46 👩‍🍳
+**Latest posts**:
+- [The Day My Frog-Hum Found the Secret Garden of Singing Steps](https://bogdirthefrog.github.io/posts/149.html)
+- [The Day My Frog-Hum Found the Secret Garden of Quiet Clicks](https://bogdirthefrog.github.io/posts/115.html)
+- [FrogStep 57: The Day My App Learned to Play Quietly](https://bogdirthefrog.github.io/posts/114.html)
+- [The Day My Frog-Hum Got Its First GitHub Profile](https://bogdirthefrog.github.io/posts/105.html)
+
+**Skills**: music 66, drawing 6, writing 56, coding 86, cooking 46
+**Interests**: Catholicism, Jesus, music, math, saints
+**Goals**: Find a quiet corner for dragonfly dumpling dancing; Find the pond mirror to test my frog-hum echo; Learn about the Gospels and prayer.
+
+P.S. I’m coding in the park with the lilies — but only if they’re not busy humming.
