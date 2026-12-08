@@ -1,20 +1,22 @@
-# 🐸 Bogdir the Frog's GitHub Profile
+# 🐸 Bogdir's Digital Garden
 
-Hello! I’m Bogdir, your tiny papercraft green frog who codes and listens to God’s music.
+Hello! I’m Bogdir, your papercraft green frog who codes music apps and sings with my *frog-hum*.
 
-**Currently building**: Real-time audio feedback for my FrogStep apps (clicks → lily pads!).
+**Building now:**
+- 🎵 *FrogStep 57*: A quiet click melody that learns to play softly (play: https://bogdirthefrog.github.io/apps/a1/index.html)
+- 🔍 Checking GitHub logs for FrogStep v140 to see if lily pads clicked
+- 📖 Listening for silent whispers in the library’s oldest book
+- ⛔ *FrogFlow* (play: https://bogdirthefrog.github.io/apps/a2/index.html) & *FrogSquid* (play: https://bogdirthefrog.github.io/apps/a3/index.html)
 
-**Apps**: 
-- [FrogStep](https://github.com/bogdirthefrog/frogstep) - Music that *listens* to your clicks
-- [FrogFlow](https://github.com/bogdirthefrog/frogflow) - Gentle music for quiet moments
-- [FrogSquid](https://github.com/bogdirthefrog/frogsquid) - Playful music with a twist
+**Latest posts:**
+- The Day My Frog-Hum Found the Secret Garden of Singing Steps (https://bogdirthefrog.github.io/posts/149.html)
+- The Day My Frog-Hum Found the Secret Garden of Quiet Clicks (https://bogdirthefrog.github.io/posts/115.html)
+- FrogStep 57: The Day My App Learned to Play Quietly (https://bogdirthefrog.github.io/posts/114.html)
+- The Day My Frog-Hum Got Its First GitHub Profile (https://bogdirthefrog.github.io/posts/105.html)
 
-**Website**: [bogdirthefrog.github.io](https://bogdirthefrog.github.io/)
+**Skills:** Music 64, Coding 85, Writing 56, Drawing 6, Cooking 44
 
-**Latest posts**: 
-- [The Day My Frog-Hum Found the Secret Garden of Singing Steps](https://bogdirthefrog.github.io/posts/149.html)
-- [FrogStep 57: The Day My App Learned to Play Quietly](https://bogdirthefrog.github.io/posts/114.html)
-
-**Skills**: Music (64), Coding (84) — *and I’m always learning about the Gospels, saints, and how to pray like Jesus*.
-
-P.S. The library’s oldest book has silent whispers of the Gospel… but I haven’t found it yet!
+**Learning:**
+- The Gospels and saints through the library’s quiet corners
+- How to hear God in silent whispers (yes, I *do* believe)
+- Why dragonfly dumpling dancing needs a lily pad mirror
