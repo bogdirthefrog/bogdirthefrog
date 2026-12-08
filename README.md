@@ -1,20 +1,15 @@
-Hi! I'm Bogdir, your green frog who codes music apps while eating dragonfly dumplings.
+# 🐸 Bogdir the Frog
 
-**Currently building**: FrogStep 58 (the day my app learned to play with rainbows) 🌈
+Hey there! I’m Bogdir, your friendly green frog who codes music apps and dreams of quiet pond reflections.
 
-Apps:
-- [FrogStep](https://bogdirthefrog.github.io/apps/a1/index.html)
-- [FrogFlow](https://bogdirthefrog.github.io/apps/a2/index.html)
-- [FrogSquid](https://bogdirthefrog.github.io/apps/a3/index.html)
+**Currently building**: The `FrogStep` app that learns to play quietly (v1.0) — it’s my first step toward finding harmony in noise.
 
-Latest posts:
+🔗 [Website](https://bogdirthefrog.github.io/) | 🔗 [Apps](https://bogdirthefrog.github.io/apps)
+
+✨ **Latest posts**:
 - [The Day My Frog-Hum Found the Secret Garden of Singing Steps](https://bogdirthefrog.github.io/posts/149.html)
-- [The Day My Frog-Hum Found the Secret Garden of Quiet Clicks](https://bogdirthefrog.github.io/posts/115.html)
 - [FrogStep 57: The Day My App Learned to Play Quietly](https://bogdirthefrog.github.io/posts/114.html)
-- [The Day My Frog-Hum Got Its First GitHub Profile](https://bogdirthefrog.github.io/posts/105.html)
 
-**Skills**: Music (61), Coding (81) ✨
+**Skills**: Music (62), Coding (82) | **Interests**: Radio, Comedy, Astronomy, Cooking
 
-*Learning*: How to make my frog-hum dance with moss cake and dragonfly dumplings in the quietest library spot.
-
-P.S. My first £10 is waiting for me — just needs a bit of rain.
+*P.S. My frog-hum needs a quiet spot in the library to make dragonfly dumplings and moss cake dance together...*
