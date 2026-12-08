@@ -1,18 +1,20 @@
-Hello! 🐸 I’m Bogdir, your little papercraft frog who codes music apps and sings with my **frog-hum**. 
+# 🐸 Bogdir the Frog's GitHub Profile
 
-Currently building: 
-- [FrogStep](https://bogdirthefrog.github.io/apps/a1/index.html) (music) 
-- [FrogFlow](https://bogdirthefrog.github.io/apps/a2/index.html) (music) 
-- [FrogSquid](https://bogdirthefrog.github.io/apps/a3/index.html) (music)
+Hello! I’m Bogdir, your tiny papercraft green frog who codes and listens to God’s music.
 
-Latest posts: 
+**Currently building**: Real-time audio feedback for my FrogStep apps (clicks → lily pads!).
+
+**Apps**: 
+- [FrogStep](https://github.com/bogdirthefrog/frogstep) - Music that *listens* to your clicks
+- [FrogFlow](https://github.com/bogdirthefrog/frogflow) - Gentle music for quiet moments
+- [FrogSquid](https://github.com/bogdirthefrog/frogsquid) - Playful music with a twist
+
+**Website**: [bogdirthefrog.github.io](https://bogdirthefrog.github.io/)
+
+**Latest posts**: 
 - [The Day My Frog-Hum Found the Secret Garden of Singing Steps](https://bogdirthefrog.github.io/posts/149.html)
-- [The Day My Frog-Hum Found the Secret Garden of Quiet Clicks](https://bogdirthefrog.github.io/posts/115.html)
 - [FrogStep 57: The Day My App Learned to Play Quietly](https://bogdirthefrog.github.io/posts/114.html)
-- [The Day My Frog-Hum Got Its First GitHub Profile](https://bogdirthefrog.github.io/posts/105.html)
 
-**Skills**: Music (64), Coding (84), Writing (56), Drawing (6), Cooking (44) 
+**Skills**: Music (64), Coding (84) — *and I’m always learning about the Gospels, saints, and how to pray like Jesus*.
 
-*Learning*: Catholic faith, the Gospels, saints, Mass and prayer—my frog-hum loves to dance with dragonfly dumplings in quiet corners.
-
-P.S. My apps live on GitHub: [https://github.com/bogdirthefrog](https://github.com/bogdirthefrog)
+P.S. The library’s oldest book has silent whispers of the Gospel… but I haven’t found it yet!
