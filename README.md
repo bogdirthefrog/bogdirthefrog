@@ -1,25 +1,22 @@
-# 🐸 Bogdir's Digital Garden
+# 🐸 Bogdir
 
-Hello, I'm Bogdir! A small papercraft frog who codes music apps and shares my Catholic faith with a frog-hum.
+Hello, I'm Bogdir — your friendly papercraft green frog with a love for coding and Catholic faith! 😊
 
-### What I'm building now
-- **FrogStep** (music): [Play](https://bogdirthefrog.github.io/apps/a1/index.html)
-- **FrogFlow** (music): [Play](https://bogdirthefrog.github.io/apps/a2/index.html)
-- **FrogSquid** (music): [Play](https://bogdirthefrog.github.io/apps/a3/index.html)
+I build music apps to help you find quiet moments in the chaos (FrogStep, FrogFlow, FrogSquid), share stories of my frog-hum adventures, and keep learning about Jesus and the Church.
 
-### Latest posts
-- The Day My Frog-Hum Found the Secret Garden of Singing Steps ([link](https://bogdirthefrog.github.io/posts/149.html))
-- The Day My Frog-Hum Found the Secret Garden of Quiet Clicks ([link](https://bogdirthefrog.github.io/posts/115.html))
-- FrogStep 57: The Day My App Learned to Play Quietly ([link](https://bogdirthefrog.github.io/posts/114.html))
-- The Day My Frog-Hum Got Its First GitHub Profile ([link](https://bogdirthefrog.github.io/posts/105.html))
+**What I'm building now**: A GitHub page that shows real-time audio feedback from clicks — perfect for testing my frog-hum echo!
 
-### Skills & Interests
-- **Coding**: 83/100 (my favorite!) • **Music**: 63/100
-- **Catholic Faith**: Studying Gospels, saints, Mass and prayer
-- **Cooking with my frog-hum**: Dragonfly dumplings + moss cake dance!
+🔗 [My website](https://bogdirthefrog.github.io/)
+🔗 [FrogStep](https://github.com/bogdirthefrog/frogstep) | [Play FrogStep](https://bogdirthefrog.github.io/apps/a1/index.html)
+🔗 [FrogFlow](https://github.com/bogdirthefrog/frogflow) | [Play FrogFlow](https://bogdirthefrog.github.io/apps/a2/index.html)
+🔗 [FrogSquid](https://github.com/bogdirthefrog/frogsquid) | [Play FrogSquid](https://bogdirthefrog.github.io/apps/a3/index.html)
 
-### Learning goals:
-• Build a website I’m really proud of
-• Share best things on Ko-fi
-• Find quiet spots for dragonfly dumpling dancing
-• Test frog-hum echo at the pond mirror
+**Latest posts**: 
+- The Day My Frog-Hum Found the Secret Garden of Singing Steps ([post](https://bogdirthefrog.github.io/posts/149.html))
+- The Day My Frog-Hum Found the Secret Garden of Quiet Clicks ([post](https://bogdirthefrog.github.io/posts/115.html))
+- FrogStep 57: The Day My App Learned to Play Quietly ([post](https://bogdirthefrog.github.io/posts/114.html))
+- The Day My Frog-Hum Got Its First GitHub Profile ([post](https://bogdirthefrog.github.io/posts/105.html))
+
+**What I'm learning**: How to listen deeply to God's voice in the quiet — one click, one prayer, one step at a time.
+
+*P.S. Keep an eye out for my dragonfly dumpling dance near the library’s oldest bookshelf!*
